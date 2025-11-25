@@ -1,0 +1,131 @@
+.container {
+    width: 1280px;
+    height: 720px;
+    box-sizing: border-box;
+    border-color: transparent;
+    display: flex;
+    margin: auto;
+}
+
+.left_side {
+    width: 288px;
+    height: 100%;
+
+    border-style: solid;
+    border-width: 5px;
+    border-color: #b21127;
+}
+
+.right_side {
+    width: 992px;
+    height: 100%;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+
+    border-style: solid;
+    border-width: 5px;
+    border-color: #b21127;
+}
+
+.back_arrow {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    width: 22px;
+    height: 20px;
+}
+
+.profile {
+    position: relative;
+    width: 216px;
+    height: 216px;
+
+    border-style: solid;
+    border-radius: 100%;
+    border-width: 10px;
+    border-color: #e07b88;
+}
+
+.profile_case {
+    position: relative;
+    margin-top: 70px;
+    margin-left: 50px;
+}
+
+.text {
+    font-size: 20px;
+    color: black;
+    font-weight: 400;
+    line-height: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.information {
+    position: relative;
+    left: 76px;
+}
+
+.right_side_background {
+    width: 992px;
+    height: 992px;
+    background: #f09da4;
+    border-radius: 80% 0% 0% 0%;
+    position: relative;
+    display: flex;
+}
+
+.namecard {
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    height: 130px;
+    width: 328px;
+}
+.name {
+    position: absolute;
+    right: 100px;
+    top: 40px;
+    margin: 0;
+   
+    font-size: 72px;
+    color: #ffffff;
+    font-weight: 800;
+
+    text-shadow:
+        -5px -5px 0 #D15364,
+         5px -5px 0 #D15364,
+        -5px  5px 0 #D15364,
+         5px  5px 0 #D15364,
+         0px -5px 0 #D15364,
+         0px  5px 0 #D15364,
+        -5px  0px 0 #D15364,
+         5px  0px 0 #D15364;
+}
+
+.act_section {
+    position: absolute;
+    top: 208px;
+    left: 352px;
+    width: 636px;
+    bottom: 0px;
+    display: flex;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    
+}
+.act_section::-webkit-scrollbar {
+    display: none;
+}
+
+.act_case {
+    
+    width: 208px;
+    height: 784px;
+    position: relative;
+    margin-left: 50px;
+}
